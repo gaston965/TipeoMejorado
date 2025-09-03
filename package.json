@@ -1,0 +1,13 @@
+{
+  "name": "pdf-text-extractor",
+  "version": "1.0.0",
+  "description": "Extrae texto de archivos PDF.",
+  "main": "main.js",
+  "homepage": "https://gaston965.github.io/pdf-text-extractor/",
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

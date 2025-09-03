@@ -1,1 +1,9 @@
-/* Add styles here */
+/* En modo apaisado, asegura que el contador esté en una posición fija */
+@media (orientation: landscape) {
+    #readonly-section #timer-display {
+        position: fixed;
+        bottom: 1rem;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
